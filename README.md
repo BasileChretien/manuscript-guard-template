@@ -12,7 +12,7 @@ Numbers in `manuscript/` are bindings into `results/` (written by the analysis) 
 This repository began as a copy of
 [manuscript-guard-template](https://github.com/BasileChretien/manuscript-guard-template),
 which holds the files `manuscript-guard init --github-actions` writes for a new paper, at
-manuscript-guard 0.2.571. To start a paper of your own from it, press **Use this
+manuscript-guard 0.2.572. To start a paper of your own from it, press **Use this
 template** on that page. Choose **Private** for a paper that is not public yet: the
 repository will hold the analysis and the drafts.
 
@@ -39,7 +39,7 @@ few lines about the paper.
 
 On each push to `main` and each pull request, GitHub runs `check` and builds the documents
 (`.github/workflows/manuscript-guard.yml`). That file and `.pre-commit-config.yaml` name
-manuscript-guard 0.2.571. What the workflow does, and how to move both to a later
+manuscript-guard 0.2.572. What the workflow does, and how to move both to a later
 release:
 [Checking a paper in GitHub Actions](https://github.com/BasileChretien/manuscript-guard/blob/main/docs/github-actions.md).
 
