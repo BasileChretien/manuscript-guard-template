@@ -3,6 +3,6 @@
 # in the workflow; `pre-commit autoupdate` moves it to the latest.
 repos:
   - repo: https://github.com/BasileChretien/manuscript-guard
-    rev: v0.2.572
+    rev: v0.2.573
     hooks:
       - id: manuscript-guard-check
