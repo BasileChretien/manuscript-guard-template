@@ -30,7 +30,7 @@ jobs:
           persist-credentials: false
       # The steps an analysis needs for `verify: true` go here: the page above has them.
       - id: guard
-        uses: BasileChretien/manuscript-guard@v0.2.573
+        uses: BasileChretien/manuscript-guard@v0.2.575
         with:
           path: "."
 
@@ -47,7 +47,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: BasileChretien/manuscript-guard/badge@v0.2.573
+      - uses: BasileChretien/manuscript-guard/badge@v0.2.575
         with:
           ok: ${{ needs.check.outputs.ok }}
           stage: ${{ needs.check.outputs.stage }}
